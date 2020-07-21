@@ -1,5 +1,7 @@
 This article explains the UI action for getting rejection comments when rejecting from a list view (update_set_ui_action_reject_with_reason.xml)
 
+![](https://github.com/ajcooper72/ServiceNow/blob/master/images/reject.png)
+
 ### Overview
 The implementation consists of three parts;
 1. UI Action - Reject (with Comment)
