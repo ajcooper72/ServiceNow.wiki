@@ -1,6 +1,6 @@
 This widget provides a character count function for multi-line text fields in the Service Portal.  This is similar to the counter available in the backend which can be enabled using the system property glide.ui.textarea.character_counter.
 
-![](https://github.com/ajcooper72/ServiceNow/blob/master/images/textarea-count.PNG)
+![](https://github.com/ajcooper72/ServiceNow/blob/master/images/text-area-example.png)
 
 This widget is used in a macro variable and relates to a multi-line text field.  The widget can be used multiple times on the same catalog item.
 
