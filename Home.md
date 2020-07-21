@@ -1,1 +1,1 @@
-My collection of tips and script that have helped me learn ServiceNow.
+My collection of tips and scripts that have helped me with ServiceNow.
