@@ -86,3 +86,42 @@ ApprovalRejectCommentsAjax.prototype = Object.extendsObject(AbstractAjaxProcesso
 
 ### UI Page
 Finally, the UI page simply grabs the message from the user.
+
+HTML
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:j2="null" xmlns:g2="null">
+	<g:dialog_notes_ok_cancel
+		dialog_id="approval_reject_reason"
+		textarea_id="approval_reject_reason_text"
+		textarea_label="${gs.getMessage('Reason')}"
+		textarea_label_title="${gs.getMessage('A reason is required to reject this approval')}"
+		textarea_name="approval_reject_reason_text"
+		textarea_onkeyup="enableButton()"
+		textarea_onchange="enableButton()"
+		textarea_style="height:auto; width: 100%; resize: vertical;"
+		textarea_title="${gs.getMessage('Enter the reason here')}"
+		ok=""
+		ok_action="rejectApprovalButton"
+		ok_id="change_confirm_ok_btn"
+		ok_title="${gs.getMessage('Reject Approval')}"
+		ok_type="button"
+		ok_style_class="btn btn-primary disabled"
+		cancel_title="${gs.getMessage('Close the dialog')}"
+	/>
+</j:jelly>
+```
+
+Client Script
+
+```javascript
+function rejectApprovalButton() {
+	var textArea = $("approval_reject_reason_text");
+	if (textArea)
+		rejectApproval(textArea.value.trim());
+}
+
+(function() {
+	$("approval_reject_reason_text").focus();
+})();
+```
