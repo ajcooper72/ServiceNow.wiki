@@ -15,7 +15,14 @@ Files when installing this update:
 Create a "Macro" or "Macro with Label" variable on catalog item or record producer.
 Set the Widget to "Star Rating" on the "Type Specifications" tab.
 
-Whilst the widget has options these are not available when used in a macro variable.  The defaults will be used for number of stars (5) and size (2em).  
+Widget options can be specified using the default value for the variable with size and star count available.
+
+```json
+{
+	'stars': 5,
+	'size': "small|medium|large"
+}
+```
 
 ### Screenshots
 ![Example](https://github.com/ajcooper72/ServiceNow/blob/master/images/star-rating.png)
