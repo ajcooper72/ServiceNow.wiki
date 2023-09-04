@@ -8,7 +8,7 @@ var AjaxATFDemo = Class.create();
 AjaxATFDemo.prototype = Object.extendsObject(AbstractAjaxProcessor, {
 
 	getUserDetails_Ajax: function() {
-		var sys_id = this.getParameter('sysparm_tu_usersysid');
+		var sys_id = this.getParameter('sysparm_usersysid');
 		return this._getUserDetails(sys_id);
 	},
 
