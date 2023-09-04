@@ -4,8 +4,8 @@ As AJAX methods retrieve parameters using *getParameter* its best to split the a
 Below is a simple example where a sys_id of a user is passed in and a JSON object returned containing email address and phone number.  
 
 ```javascript
-var TuAjaxATFDemo = Class.create();
-TuAjaxATFDemo.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+var AjaxATFDemo = Class.create();
+AjaxATFDemo.prototype = Object.extendsObject(AbstractAjaxProcessor, {
 
 	getUserDetails_Ajax: function() {
 		var sys_id = this.getParameter('sysparm_tu_usersysid');
@@ -35,7 +35,7 @@ TuAjaxATFDemo.prototype = Object.extendsObject(AbstractAjaxProcessor, {
 		return new JSON().encode(user_obj);
 	},
 
-	type: 'TuAjaxATFDemo'
+	type: 'AjaxATFDemo'
 });
 
 ```
@@ -50,7 +50,7 @@ The server side script test step can now call the non-AJAX method with a sys_id 
 	var grUser = new GlideRecord('sys_user');
 	if (grUser.get(user_sysid)) {
 
-		var userJSON = new TuAjaxATFDemo().getUserDetails(grUser.getUniqueValue());
+		var userJSON = new AjaxATFDemo().getUserDetails(grUser.getUniqueValue());
 		userJSON = JSON.parse(userJSON);
 		gs.log("Phone (sys_user) " + grUser.phone + " (json) " + userJSON['phone_number'], "ATF-LOG");
 		gs.log("Email (sys_user) " + grUser.email + " (json) " + userJSON['email_address'], "ATF-LOG");
