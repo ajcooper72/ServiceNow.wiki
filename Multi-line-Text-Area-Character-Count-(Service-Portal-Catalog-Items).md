@@ -15,7 +15,7 @@ Files when installing this update:
 ### Configuration Instructions
 On a catalog item, create a new multi-line text field.
 
-Now create a "Macro" variable and set the following values;
+Now create a "Custom" variable and set the following values;
 1. On Type specifications tab, set the Widget to "Textarea Character Count".
 
 2. For the default value enter a JSON value in the following format:
